@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme {
+    --color-blubrand: #30aae5;
+    --color-blubrand-dark: #023e6e;
+}
+
+@keyframes bounce-twice {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    20% {
+        transform: translateY(-6px);
+    }
+
+    40% {
+        transform: translateY(0);
+    }
+
+    60% {
+        transform: translateY(-4px);
+    }
+
+    80% {
+        transform: translateY(0);
+    }
+}
+
+.bounce-twice {
+    animation: none;
+}
+
+.menuMap:hover .bounce-twice {
+    animation: bounce-twice 0.8s ease forwards repeat;
+}
